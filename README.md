@@ -34,7 +34,7 @@
 <a id="start"></a>
 ## Первый запуск
 
-Понадобятся **Windows 10 или 11 x64**, Microsoft Edge WebView2, собственная копия игры и установленный [VODKA](https://github.com/skuza-oss/vodka) или [LarpCity](https://github.com/larpcity/larp). Игра и эти лаунчеры в комплект не входят.
+Понадобятся **Windows 10 или 11 x64**, собственная копия игры и установленный [VODKA](https://github.com/skuza-oss/vodka) или [LarpCity](https://github.com/larpcity/larp). Игра и эти лаунчеры в комплект не входят.
 
 1. Откройте [последний релиз](https://github.com/GhettoLifeHF/gtamods/releases/latest). В разделе **Assets** скачайте файл `.exe` и запустите его.
 2. Откройте **Настройки → Запуск игры** и выберите профиль. Если автоматический поиск не нашёл лаунчер, укажите файлы вручную.
