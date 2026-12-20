@@ -18,7 +18,7 @@
   </p>
 </div>
 
-**GTA 6 MODS** объединяет каталог модов, управление установленными пакетами и запуск игры через LARP или VODKA. На карточке сразу видно, где работает мод. Если у него есть горячие клавиши, нажмите значок клавиатуры рядом с кнопкой установки.
+**GTAArynax** позволяет устанавливать самые разные моды в 1 клик. Приложение объединяет каталог модов, управление установленными и поддержку LARP или VODKA. На карточке сразу видно, где работает мод. Если у него есть горячие клавиши, нажмите значок клавиатуры рядом с кнопкой установки.
 
 ![Главный экран GTA 6 MODS от ARYNAX](https://github.com/GhettoLifeHF/gtamods/blob/main/bin/main.png?raw=true)
 
@@ -112,26 +112,6 @@ Brian’s Boatworks & Marina и Home Sweet Home нельзя включать о
 Откройте **Настройки → Журнал ошибок**. При создании [обращения](https://github.com/GhettoLifeHF/gtamods/issues) укажите версию приложения, профиль и версию лаунчера, название мода и действия перед ошибкой. Уберите из сообщения личные данные и пути с именем пользователя.
 
 По умолчанию данные приложения хранятся в `%LOCALAPPDATA%\ARYNAX\GTA 6 MODS`. Для отдельной тестовой папки задайте переменную окружения `GTA6_MODS_HOME`.
-
-</details>
-
-## Для разработчиков
-
-**Rust · Tauri 2 · React · TypeScript · Vite**
-
-<details>
-<summary><strong>Сборка под Windows x64</strong></summary>
-
-Установите Node.js с npm, Rust stable для `x86_64-pc-windows-msvc`, Visual Studio Build Tools с компонентами C++ и Windows SDK. В корне проекта откройте **x64 Developer PowerShell** и выполните
-
-```powershell
-npm ci
-npm run build
-cargo test --locked --release --features custom-protocol
-cargo build --locked --release --features custom-protocol
-```
-
-Готовый файл — `target\release\gta6-mods.exe`.
 
 </details>
 
