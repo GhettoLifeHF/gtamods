@@ -20,7 +20,7 @@
 
 **GTAArynax** позволяет устанавливать самые разные моды в 1 клик. Приложение объединяет каталог модов, управление установленными и поддержку LARP или VODKA. На карточке сразу видно, где работает мод. Если у него есть горячие клавиши, нажмите значок клавиатуры рядом с кнопкой установки.
 
-![Главный экран GTA 6 MODS от ARYNAX](https://github.com/GhettoLifeHF/gtamods/blob/main/bin/main.png?raw=true)
+![Главный экран GTA 6 MODS от ARYNAX](https://github.com/GhettoLifeHF/gtamods/blob/main/bin/mainnew.png?raw=true)
 
 ## Возможности
 
